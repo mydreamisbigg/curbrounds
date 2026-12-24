@@ -1,0 +1,30 @@
+{
+  "name": "curbrounds",
+  "displayName": "CurbRounds",
+  "version": "0.1.0",
+  "description": "Checks what a healthcare app shows any visitor (certificate, security headers, email protection, trackers) and ranks the fixes.",
+  "author": {
+    "name": "mydreamisbigg",
+    "url": "https://github.com/mydreamisbigg"
+  },
+  "homepage": "https://github.com/mydreamisbigg/curbrounds",
+  "repository": "https://github.com/mydreamisbigg/curbrounds",
+  "license": "Apache-2.0",
+  "keywords": [
+    "healthcare",
+    "security",
+    "hipaa",
+    "mcp"
+  ],
+  "supportUrl": "https://github.com/mydreamisbigg/curbrounds/issues",
+  "documentationUrl": "https://github.com/mydreamisbigg/curbrounds#readme",
+  "privacyPolicyUrl": "https://github.com/mydreamisbigg/curbrounds/blob/main/PRIVACY.md",
+  "mcpServers": {
+    "curbrounds": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/bundle/curbrounds.mjs"
+      ]
+    }
+  }
+}
