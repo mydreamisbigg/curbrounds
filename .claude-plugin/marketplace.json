@@ -1,0 +1,14 @@
+{
+  "name": "curbrounds",
+  "owner": {
+    "name": "mydreamisbigg"
+  },
+  "plugins": [
+    {
+      "name": "curbrounds",
+      "source": "./",
+      "description": "Checks what a healthcare app shows any visitor (certificate, security headers, email protection, trackers) and ranks the fixes."
+    }
+  ],
+  "description": "CurbRounds: outside-in security checks for healthcare apps."
+}
